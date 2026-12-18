@@ -156,6 +156,21 @@ h3::after { content: ""; flex: 1; border-top: 1px solid var(--line); }
   .facts b { font-size: 17px; }
 }
 footer { font-size: 12px; color: var(--muted); text-align: center; letter-spacing: .08em; }
+/* 一覧のカード（簡潔版） */
+.list { display: flex; flex-direction: column; gap: 16px; }
+.item { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; }
+.item .inner { gap: 14px; }
+.summary { font-size: 14.5px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tags span { font-size: 12px; background: var(--amber-soft); border-radius: 999px; padding: 2px 10px; }
+.more { display: flex; align-items: center; justify-content: center; background: var(--fg); color: var(--bg); text-decoration: none; font-weight: 700; border-radius: 14px; padding: 13px 18px; font-size: 15px; }
+.more:hover { filter: brightness(1.1); }
+.more:focus-visible, .back:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; }
+/* 詳細ページ */
+.back { align-self: flex-start; font-size: 14px; font-weight: 700; color: var(--amber-deep); text-decoration: none; }
+.back:hover { text-decoration: underline; }
+.mini-logo { width: 100%; max-width: 260px; align-self: center; background: var(--plate); border-radius: 12px; padding: 8px 12px; }
+.mini-logo img { display: block; width: 100%; height: auto; }
 </style>
 </head>
 <body>
@@ -165,135 +180,41 @@ footer { font-size: 12px; color: var(--muted); text-align: center; letter-spacin
     <div class="title-line">CRESCIA STORE</div>
     <h1>クレッシャストア</h1>
     <p class="lead">料理代行を始めたい方、独立して続けていきたい方へ。Cresciaがお届けする講座と教材です。</p>
-    <nav class="toc" aria-label="商品">
-      <a href="#startpack">料理代行スタートパック</a>
-      <a href="#course">独立開業オンラインコース</a>
-      <a href="#legal">法務整備スターターセット</a>
-    </nav>
   </header>
 
-  <!-- 1. スタートパック -->
-  <article class="product" id="startpack">
-    <div class="band">
-      <span class="kicker">2027年1月開講・お申し込み受付中</span>
-      <h2>料理代行スタートパック</h2>
-    </div>
-    <div class="inner">
-      <p class="catch">好きな料理を、誰かの暮らしを支える仕事に。</p>
-      <div class="facts">
-        <div><b>3か月</b><span>期間</span></div>
-        <div><b>全9回</b><span>実践講義</span></div>
-        <div><b>6名</b><span>各期の定員</span></div>
+  <div class="list">
+    <article class="item">
+      <div class="band"><span class="kicker">2027年1月開講・お申し込み受付中</span><h2>料理代行スタートパック</h2></div>
+      <div class="inner">
+        <p class="summary">専門家のeラーニングと現役料理代行人の実践講義で、開業までの準備ができる3か月のプログラム。</p>
+        <div class="facts">
+          <div><b>3か月</b><span>期間</span></div>
+          <div><b>全9回</b><span>実践講義</span></div>
+          <div><b>6名</b><span>各期の定員</span></div>
+        </div>
+        <div class="tags"><span>オンラインコースの全内容つき</span><span>Crescia半年無料特典</span></div>
+        <a class="more" href="store-startpack.html">詳しく見る ›</a>
       </div>
-      <div class="voices" aria-label="こんな方へ">
-        <p>「料理が好き！」</p>
-        <p>「自分の得意なことを仕事にしたい」</p>
-        <p>「料理代行を始めたいけど、何から準備すればいい？」</p>
-        <p>「自信を持ってお客様のお宅に訪問したい」</p>
+    </article>
+
+    <article class="item">
+      <div class="band"><span class="kicker">自分のタイミングで学べるeラーニング</span><h2>独立開業オンラインコース</h2></div>
+      <div class="inner">
+        <p class="summary">法務・保険・公式LINE・経理の実務の基礎を、自分のペースで学べるコース。</p>
+        <div class="tags"><span>法務 動画8本</span><span>保険 テキスト</span><span>公式LINE フォロー会</span><span>経理 動画1本</span></div>
+        <a class="more" href="store-course.html">詳しく見る ›</a>
       </div>
-      <p>そんな方の最初の一歩を支える、実践型の開業支援プログラムです。専門家によるeラーニングと、現役料理代行講師による実践講義を組み合わせ、知識だけでなく「実際に仕事として始める力」を身につけます。</p>
-      <a class="included" href="#course">
-        <span class="included-label">セット内容</span>
-        <span class="included-body"><b>「独立開業オンラインコース」のすべての内容が含まれています</b>法務・保険・公式LINE活用・経理の講座を、スタートパックの中で受講できます ›</span>
-      </a>
-      <h3>特徴</h3>
-      <ul class="checks">
-        <li><span>専門家監修のカリキュラムで、開業に必要な知識を学べる</span></li>
-        <li><span>現役料理代行人による実践講義</span></li>
-        <li><span>ロールプレイングで、実際の訪問に向けた準備ができる</span></li>
-        <li><span>サービス設計・料金設定・顧客対応まで学べる</span></li>
-        <li><span>全国料理代行サロンCresciaの半年無料特典付き</span></li>
-      </ul>
-      <p class="message">料理ができることと、料理を仕事として届けることは違います。だからこそ、開業前に必要な知識と実践を学び、安心して一歩を踏み出せる土台づくりを大切にしています。</p>
-      <a class="cta" href="https://crescia-linq.github.io/crescia/community.html" target="_blank" rel="noopener">詳細・お申し込み ›</a>
-      <p class="cta-sub">各期6名限定</p>
-    </div>
-  </article>
+    </article>
 
-  <!-- 2. オンラインコース -->
-  <article class="product" id="course">
-    <div class="band">
-      <span class="kicker">自分のタイミングで学べるeラーニング</span>
-      <h2>独立開業オンラインコース</h2>
-    </div>
-    <div class="inner">
-      <p class="catch">「料理代行として活動したい」<br>「プラットフォームから独立したい」</p>
-      <p>けれど、どうしたらいいのかわからない。そんなメンバーの声から生まれた、独立開業を目指す方のためのオンラインコースです。法務・保険・経理・公式LINE設定など、専門家による実務の基礎を学べます。</p>
-      <p>正解を伝えるものではなく、<b>個人事業主の料理代行人に特化した</b>、自分で判断・設計するためのパッケージです。</p>
-      <h3>カリキュラム</h3>
-      <div class="modules">
-        <div class="module">
-          <div class="module-head"><b>法務</b><span>動画10〜15分×8本（計120分）</span></div>
-          <ul>
-            <li>最低限押さえるべき法律の全体像</li>
-            <li>特定商取引法と注意点</li>
-            <li>個人情報保護とプライバシーポリシー</li>
-            <li>トラブルを防ぐ契約書</li>
-            <li>利用規約のポイント</li>
-            <li>よくあるQ&amp;A集</li>
-          </ul>
-        </div>
-        <div class="module">
-          <div class="module-head"><b>保険とリスクマネジメント</b><span>テキスト受講</span></div>
-          <ul>
-            <li>賠償責任と損害の基本ルール</li>
-            <li>賠償責任保険の仕組みと設計</li>
-            <li>特約の重要性</li>
-            <li>事故発生時の初期対応</li>
-            <li>料理代行サービスの保険選びのポイント</li>
-          </ul>
-        </div>
-        <div class="module">
-          <div class="module-head"><b>公式LINE活用</b><span>1時間のフォロー作成会</span></div>
-          <ul>
-            <li>予約のための公式LINEの初期設定方法</li>
-          </ul>
-        </div>
-        <div class="module">
-          <div class="module-head"><b>経理・確定申告</b><span>動画30分×1本</span></div>
-          <ul>
-            <li>個人事業主として必要な確定申告の知識</li>
-            <li>仕訳と経理の流れ</li>
-          </ul>
-        </div>
+    <article class="item">
+      <div class="band"><span class="kicker">ひな形5点・ダウンロード</span><h2>法務整備スターターセット</h2></div>
+      <div class="inner">
+        <p class="summary">行政書士 南部成美先生監修。料理代行に必要な法務書面のひな形5点セット。</p>
+        <div class="tags"><span>単発・継続サービス対応</span><span>使い方の解説つき</span></div>
+        <a class="more" href="store-legal.html">詳しく見る ›</a>
       </div>
-      <h3>お申し込み後の流れ</h3>
-      <ol class="flow">
-        <li><span>申し込みフォームに入力</span></li>
-        <li><span>入金のご案内をお送りします</span></li>
-        <li><span>ご入金確認後、eラーニング登録のご案内</span></li>
-        <li><span>受講開始</span></li>
-        <li><span>公式LINE設定のオンラインフォローは、お問い合わせ時に日程を調整します</span></li>
-      </ol>
-      <p class="note">※定員に達した場合は、先着順でのご案内となります。</p>
-      <p class="note">※このコースの内容は、すべて<a href="#startpack">料理代行スタートパック</a>にも含まれています。</p>
-      <a class="cta" href="https://manager.the-online-class.com/enterprise/oYTNykTMgoTZ/landing_page/ogN5QDI6AHb/show" target="_blank" rel="noopener">詳細・お申し込み ›</a>
-    </div>
-  </article>
-
-  <!-- 3. 法務セット -->
-  <article class="product" id="legal">
-    <div class="band">
-      <span class="kicker">ひな形5点・ダウンロード</span>
-      <h2>法務整備スターターセット</h2>
-    </div>
-    <div class="inner">
-      <p class="by">監修：<b>行政書士 南部成美 先生</b></p>
-      <p class="catch">料理代行サービスを、安心して始める・続けるために。</p>
-      <p>料理代行サービスの運営に最低限必要な法務書面を、ご自身で整えたい方向けにまとめました。単発サービス・継続サービスのどちらにも対応しています。</p>
-      <h3>セット内容</h3>
-      <ol class="docs">
-        <li><span>特定商取引法に基づく表記</span></li>
-        <li><span>プライバシーポリシー</span></li>
-        <li><span>単発サービス用 利用規約</span></li>
-        <li><span>継続サービス用 契約書</span></li>
-        <li><span>サービス内容確認書</span></li>
-      </ol>
-      <p class="note">各書面の最後に、使い方の解説が入っています。</p>
-      <a class="cta" href="https://school.narumioffice.com/membership/cressia/" target="_blank" rel="noopener">詳細を見る ›</a>
-    </div>
-  </article>
-
+    </article>
+  </div>
   <footer>Crescia ─ 全国料理代行サロン</footer>
 </div>
 </body>
